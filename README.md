@@ -15,7 +15,8 @@
 ### 1. 克隆或下载项目
 
 ```bash
-cd c:\Users\tozho\vscodelearning\weather
+git clone https://github.com/towermac/weathermcp.git
+cd weathermcp
 ```
 
 ### 2. 安装依赖
